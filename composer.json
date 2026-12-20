@@ -23,10 +23,18 @@
     },
     "type": "magento2-module",
     "license": "MIT",
+    "homepage": "https://byte8.io/integrations/stock-radar",
+    "support": {
+        "email": "support@byte8.io",
+        "docs": "https://byte8.io/integrations/stock-radar",
+        "issues": "https://github.com/byte8io/magento-stock-radar/issues",
+        "source": "https://github.com/byte8io/magento-stock-radar"
+    },
     "authors": [
         {
             "name": "Byte8 Ltd",
-            "email": "support@byte8.io"
+            "email": "support@byte8.io",
+            "homepage": "https://byte8.io"
         }
     ],
     "autoload": {

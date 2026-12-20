@@ -77,4 +77,12 @@ The dispatch worker runs every minute by default (`byte8_stock_radar_dispatch`).
 
 ## Support
 
-Byte8 Ltd — support@byte8.io
+Byte8 Ltd — support@byte8.io, or open an issue on
+[GitHub](https://github.com/byte8io/magento-stock-radar/issues).
+
+## About
+
+Built and maintained by [Byte8](https://byte8.io), makers of monitoring,
+deployment and integration tools for Magento, Adobe Commerce and Mage-OS.
+
+- Product page: [byte8.io/integrations/stock-radar](https://byte8.io/integrations/stock-radar)
