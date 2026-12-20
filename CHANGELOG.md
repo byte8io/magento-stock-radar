@@ -2,6 +2,13 @@
 
 All notable changes to `byte8/module-stock-radar` are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); subsequent releases are written automatically by [release-please](https://github.com/googleapis/release-please) from Conventional Commits — see [`RELEASING.md`](./RELEASING.md).
 
+## [1.1.2](https://github.com/byte8io/magento-stock-radar/compare/v1.1.1...v1.1.2) (2026-12-20)
+
+
+### Documentation
+
+* add homepage, support links and About section ([d326aab](https://github.com/byte8io/magento-stock-radar/commit/d326aab61cdb68f9ab9e8cd498acbf9debcd7cd7))
+
 ## [1.1.1](https://github.com/byte8io/magento-stock-radar/compare/v1.1.0...v1.1.1) (2026-09-26)
 
 
